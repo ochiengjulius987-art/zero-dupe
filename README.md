@@ -3,7 +3,7 @@ A lightweight, cross-distro Linux utility that automatically scans your personal
 
 ## Quick Install
 ```bash
-git clone https://github.com
+git clone https://github.com/ochiengjulius987-art/zero-dupe.git
 cd zero-dupe
 chmod +x install.sh
 ./install.sh
